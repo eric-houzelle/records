@@ -1,0 +1,29 @@
+# Environnements et dépendances : ils se recréent (voir studio/README.md)
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Modèles de séparation : audio-separator les retélécharge (plusieurs Go)
+models/
+
+# Audio : morceaux du commerce et leurs pistes, jamais dans le dépôt
+spike/tracks/
+spike/out/
+studio/data/
+*.flac
+*.wav
+*.mp3
+*.m4a
+*.aiff
+
+# Clés et secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Builds et caches
+.next*/
+*.tsbuildinfo
+.DS_Store
